@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Jacobs Moyomade👋
 
-<!--
-**Yomade-dev/Yomade-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MERN Stack Developer based in Nigeria, building responsive web applications.
 
-Here are some ideas to get you started:
+## Featured Project: TradeByBarter
+A barter trading app where users swap items and chat in real time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Live demo](https://tradebybarter-frontend-oieb.vercel.app/)
+- [Frontend code](https://github.com/Yomade-dev/tradebybarter-frontend)
+- [Backend code](https://github.com/Yomade-dev/tradebybarter-backend)
+
+## Skills
+- **Frontend:** HTML, CSS, JavaScript, React, Bootstrap
+- **Backend:** Node.js, Express.js, MongoDB
+- **Tools:** Git, GitHub, Vercel
+
+## About Me
+I trained in web development at SQI College of ICT. I also hold a B.Sc. in Political Science and have teaching experience, which helps me explain ideas clearly.
+
+I'm open to internship and entry-level developer roles.
+
+## Contact
+- [LinkedIn](https://www.linkedin.com/in/jacobs-moyomade-701a92374)
+- Email: jacmicheal22@gmail.com
